@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "Sorry I missed the 9 AM call: at 8:52 the dentist numbed half my face, "
-    "and I still can't say 'quarterly' without drooling."
+    "Sorry I missed 9 AM: the school run ended with Leo's lunchbox "
+    "in my bag and my laptop in his classroom."
 )
 
 
